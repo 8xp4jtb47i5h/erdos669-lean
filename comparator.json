@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos669.erdos_669.variants.upper_bound",
+    "Erdos669.erdos_669.variants.limit_le"
+  ],
+  "definition_names": [
+    "Erdos669.linesWithAtLeastPointsFor",
+    "Erdos669.lineCountsAtLeast",
+    "Erdos669.maxLinesAtLeast"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
